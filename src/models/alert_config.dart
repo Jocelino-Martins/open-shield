@@ -1,1 +1,3 @@
-
+class AlertConfig {  final String triggerPhrase;  final double acousticThresholdDb;  final int bluetoothRssiLimit;  final List<String> emergencyContacts;  final bool enableFallbackTracking;
+  const AlertConfig({    required this.triggerPhrase,    this.acousticThresholdDb = 85.0,    this.bluetoothRssiLimit = -80,    this.emergencyContacts = const [],    this.enableFallbackTracking = true,  });
+  Map<String, dynamic> toMap() {    return {      'triggerPhrase': triggerPhrase,      'acousticThresholdDb': acousticThresholdDb,      'bluetoothRssiLimit': bluetoothRssiLimit,      'emergencyContacts': emergencyContacts,      'enableFallbackTracking': enableFallbackTracking,    };  }}
